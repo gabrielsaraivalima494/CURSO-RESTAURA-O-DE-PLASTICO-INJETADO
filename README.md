@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Curso de Restauração de Carenagens e Plásticos Injetados de Motos — NALDO Estética Automotiva</title>
+  <title>Curso de Restauração de Carenagens de Plásticos Injetados de Motos — NALDO Estética Automotiva</title>
 
   <link id="dynamic-favicon" rel="icon" type="image/jpeg" href="67444_2.jpeg" />
 
@@ -181,7 +181,7 @@
     </div>
   </header>
 
-  <!-- 2. SEÇÃO HERO FOCADA EM CARENAGENS E PLÁSTICOS INJETADOS DE MOTOS -->
+  <!-- 2. SEÇÃO HERO FOCADA EM CARENAGENS DE PLÁSTICOS INJETADOS DE MOTOS -->
   <section id="o-curso" class="naldo-hero-bg relative pt-10 pb-20 lg:pt-16 lg:pb-24 border-b border-white/10 overflow-hidden">
     <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-naldo-electric to-transparent opacity-70"></div>
 
@@ -399,7 +399,7 @@
           </div>
           <h3 class="font-bold text-lg text-white mb-2">Milhões de Motos Queimadas de Sol</h3>
           <p class="text-sm text-naldo-silver leading-relaxed">
-            CG Titan, Fan, Start, Bros, XRE, Biz, Pop e Crosser ficam estacionadas no sol o dia inteiro. O plástico injetado vermelho, azul, preto ou branco fica fosco e esbranquiçado rapidamente.
+            Bros, XRE, Biz, Pop e Crosser ficam estacionadas no sol o dia inteiro. O plástico injetado vermelho, azul, preto ou branco fica fosco e esbranquiçado rapidamente.
           </p>
         </div>
 
